@@ -63,7 +63,7 @@ class Program
 
 
 
-// REF:  mevcut değişkenle çalışır.
+// REF:  mevcut değişkenle çalışır.         E
 // değişken önceden değer almış olmalı
 // metot yeni değer atamak zorunda değil 
 // var olan değişkeni değiştirmek için kullanılır
