@@ -1,9 +1,28 @@
-﻿namespace Nesneler1;
+﻿/*Sınıf diyagramı, sınıfların yapısını ve birbirleriyle ilişkilerini gösteren bir çizimdir. Nesne yönelimli programlamada kullandığımız UML diyagramlarından biridir.
 
-class Program
+Örneğin bir Araba sınıfın olsun: 
+*/
+
+
+/* class Araba
 {
-    static void Main(string[] args)
+    public string Marka { get; set; }
+    public int Hiz { get; set; }
+
+    public void Hizlan()
     {
-        Console.WriteLine("Hello, World!");
+        Hiz += 10;
     }
 }
+*/
+
+
+using Nesneler1;
+
+Number number = new Number(); // Referans | nesne
+number.SingleNumber = -10;
+number.Description = "Numaralar üzerinde işlem yapmak üzere tasarlanmış sınıfımızdır.";
+number.Count = 0;
+
+Console.WriteLine($"Number: {number.SingleNumber}");
+System.Console.WriteLine($"Count: {number.Count}");
