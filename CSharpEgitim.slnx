@@ -2,6 +2,18 @@
   <Folder Name="/Diziler ve List/">
     <Project Path="Diziler ve List/DizilerVeList.csproj" />
   </Folder>
+  <Folder Name="/döngüler static recursion çalışması/">
+    <Project Path="döngüler static recursion çalışması/DongulerStaticRecursionCalismasi.csproj" />
+  </Folder>
+  <Folder Name="/microsof methods/">
+    <Project Path="microsof methods/MicrosofMethods.csproj" />
+  </Folder>
+  <Folder Name="/nesneler 1/">
+    <Project Path="nesneler 1/Nesneler1.csproj" />
+  </Folder>
+  <Folder Name="/ref out params çalışması/">
+    <Project Path="ref out params çalışması/RefOutParamsCalismasi.csproj" />
+  </Folder>
   <Folder Name="/String Veri Yapıları Örnekleme ve Çalışma/">
     <Project Path="String Veri Yapıları Örnekleme ve Çalışma/StringVeriYapilariOrneklemeVeCalisma.csproj" />
   </Folder>
@@ -10,4 +22,7 @@
   </Folder>
   <Project Path="ConsoleApp1/ConsoleApp1.csproj" />
   <Project Path="Döngüler/Döngüler.csproj" />
+  <Project Path="geliştirmeMetotlar/geliştirmeMetotlar.csproj" />
+  <Project Path="methodfalBAK/methodfalBAK.csproj" />
+  <Project Path="methods_turkcell/methods_turkcell.csproj" />
 </Solution>

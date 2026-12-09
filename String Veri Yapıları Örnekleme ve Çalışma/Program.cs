@@ -151,6 +151,11 @@ Console.WriteLine(jsonVerbatim);
 */
 
 
+
+
+
+
+/*
 Random rnd = new Random();
 
 string userCode = "";
@@ -181,6 +186,25 @@ for (int i = 0; i < 6; i++)
 Console.WriteLine($"Oluşturulan kullanıcı kodu: {userCode}");
 
 Console.WriteLine($"Kod uzunluğu: {userCode.Length}");
+*/
+
+Console.WriteLine("String Veri Yapıları Örnekleme ve Çalışma");
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
