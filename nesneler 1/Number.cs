@@ -11,6 +11,14 @@ class Number
         Console.WriteLine($"number: {_number:N0}");
     }
 
+    public Number(int singleNumber, string description, int count = -1)
+    {
+        SingleNumber = singleNumber;
+        Description = description;
+        Count = count;
+
+    }
+
     public int SingleNumber // full property
     {
         get
@@ -39,7 +47,7 @@ class Number
     }
 
     public int Count { get; set; } // auto property
-    
+
     // özel bir kontrol gerekmiyorsa bu kısa biçimi kullanabiliriz:
     // number.Count = 5;   // set
     // Console.WriteLine(number.Count);   // get
