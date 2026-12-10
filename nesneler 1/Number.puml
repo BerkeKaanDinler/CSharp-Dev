@@ -1,0 +1,23 @@
+@startuml
+title Number sınıf diyagramı
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+
+class Number {
+    - _number : int = 3
+    - description : string = ""
+    .. Yapıcı metotlar ..
+    + Number()
+    + Number(singleNumber : int, description : string, count : int = -1)
+    .. Özellikler ..
+    + SingleNumber : int
+    + Description : string
+    + Count : int
+}
+
+note right of Number
+  SingleNumber: Negatif değer atanırsa 0 saklanır.
+  Count: Otomatik özellik (get; set;).
+end note
+
+@enduml
