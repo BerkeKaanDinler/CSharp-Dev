@@ -32,11 +32,21 @@ var number2 = new Number()
 };
 
 
+var number3 = new Number(55,"55 sayısını dikkate al.");
+
+
+
 
 Console.WriteLine($"Number: {number.SingleNumber}");
 System.Console.WriteLine($"Count: {number.Count}");
 
 System.Console.WriteLine($"number: {number2.SingleNumber}");
 System.Console.WriteLine($"count: {number2.Count}");
+
+System.Console.WriteLine($"number: {number3.SingleNumber}");
+System.Console.WriteLine($"count: {number3.Count}");
+
+var deneme = new Number(25, "Constructor denemesi");
+Console.WriteLine($"Sayı: {deneme.SingleNumber}, Count: {deneme.Count}");
 
 Console.ReadKey();
